@@ -95,7 +95,7 @@ Kartra isn't overpriced just because it costs more. Based on its pricing page, h
 - **HIPAA compliance at no extra cost**, according to the FAQ, which may matter to health and wellness coaches who collect sensitive information.
 - **Checkout language options**: the FAQ lists about two dozen checkout languages and 21 account currencies.
 
-If you run an established coaching business with a large list, a support team and complex funnels, some of these could replace other paid tools. That makes Kartra's price easier to justify. Our [ClickFunnels vs Systeme.io yearly cost comparison](/clickfunnels-vs-systeme-io-yearly-cost/) runs the same math against another premium funnel builder.
+If you run an established coaching business with a large list, a support team and complex funnels, some of these could replace other paid tools. That makes Kartra's price easier to justify. Our [ClickFunnels vs Systeme.io yearly cost comparison](/clickfunnels-vs-systeme-io-yearly-cost/) runs the same math against another premium funnel builder, and our [Systeme.io vs GoHighLevel cost comparison](/systeme-io-vs-gohighlevel-cost/) covers the agency-focused option.
 
 ## Where Systeme.io gives you more for less
 
